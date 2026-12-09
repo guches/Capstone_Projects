@@ -4,3 +4,4 @@ The repository is to showcase the Capstone projects that I have done in my learn
 2. IBM Scrum Project
 3. IBM Systems Analyst
 4. AI Governance and Risk Management
+5. Governance Risk and Compliance
