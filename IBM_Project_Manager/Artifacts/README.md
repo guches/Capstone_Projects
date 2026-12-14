@@ -21,13 +21,13 @@ The Stacey diagram analysis shows the project goals and recommends planning and 
 
 This module introduced the adaptive or Scrum portion of our course. Part of the project scenario is to develop an app that provides real-time marketing data to AHI Inc. using Scrum methodology, overview of module 3:
 
-•	I began by developing User Stories, a Product Backlog, and a Sprint Backlog to support the AHI app development using templates and examples provided to guide me.
-•	You can view short Instructional video that provides an overview and example of a User Story, Product Backlog, and Sprint Backlog. This video shows the specifics of the documents and provides instructions on how to complete them.
-•	I was introduced to the concept of a Kanban board and explains burndown charts. I was presented with a Kanban board and burndown chart I analyzed the problems presented in these documents. You will assess what changes the team should make now and what changes the team should have made earlier.
+- I began by developing User Stories, a Product Backlog, and a Sprint Backlog to support the AHI app development using templates and examples provided to guide me.
+- You can view short Instructional video that provides an overview and example of a User Story, Product Backlog, and Sprint Backlog. This video shows the specifics of the documents and provides instructions on how to complete them.
+- I was introduced to the concept of a Kanban board and explains burndown charts. I was presented with a Kanban board and burndown chart I analyzed the problems presented in these documents. You will assess what changes the team should make now and what changes the team should have made earlier.
 
 **Module 4** covered predictive monitoring and controlling and closeout activities and highlights status reporting, managing change, and closeout reporting. Effective status reporting, change management, and closeout are critical to project management success.
-•	I began with a short update on the AHI App development project as a whole. I used this update to create a project status report.
-•	Next, I view a short demonstration video illustrating a status report and change form Instructions to complete the provided forms. Followed by a hands-on activity to analyze a proposed AHI App development project change, complete a change form, and provided an updated status report.
-•	I then completed an AHI App development project closeout report. 
+- I began with a short update on the AHI App development project as a whole. I used this update to create a project status report.
+- Next, I view a short demonstration video illustrating a status report and change form Instructions to complete the provided forms. Followed by a hands-on activity to analyze a proposed AHI App development project change, complete a change form, and provided an updated status report.
+- I then completed an AHI App development project closeout report. 
 
 **Module 5** was concluded with an AI – Graded submission of the documented prepared in the previous modules.
