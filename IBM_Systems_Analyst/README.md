@@ -1,11 +1,11 @@
-**IBM System Analysis Professional Certificate**
+# IBM System Analysis Professional Certificate
 
 During this program, I explored the role of a systems analyst. Through hands-on practice in systems analysis, process modeling, and requirements gathering, I learnt how to identify business needs, map workflows, and support the design of IT solutions that make an impact. I used tools like Excel, Cognos, and data modeling techniques—while learning to create documentation and visualize processes.
 
 I gained experince on how systems analysts support agile projects, contribute to change management efforts, and keep teams aligned through stakeholder and risk management strategies. I explored system design, testing, and maintenance—and got familiar with how generative AI is shaping solution development. Additionally, I prepare for the Certified Information Systems Auditor (CISA) professional certification exam. Plus, I completed a capstone project that mirrors the real-world challenges analysts solve. 
 
 
-Applied Learning Project
+## Applied Learning Project
 
 I gained job-ready experience when I completed the following projects: 
 
@@ -21,7 +21,7 @@ I gained job-ready experience when I completed the following projects:
 
 Develop a comprehensive testing, deployment, and maintenance plan for a robust, scalable, and reliable corporate software application, using test cases, deployment pipelines, and proactive maintenance strategies.
 
-The Courses completed in the Professional Certificate:
+## The Courses completed in the Professional Certificate:
 
 1. Introduction to Systems Analysis
 2. Project, Stakeholder, and Requirements
