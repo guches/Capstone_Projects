@@ -1,4 +1,4 @@
-**IBM Project Manager Professional Certificate**
+# IBM Project Manager Professional Certificate
 
 The Professional Certificate gave me the job-ready skills and hands-on experience launch my career in Project Management.
 
@@ -10,7 +10,7 @@ I also prepared for the Certified Associate in Project Management (CAPM) exam fr
 
 Applied Learning Project: During this program, I gained valuable practical experience through hands-on labs and projects. The sub-projects in the folder demonstrable grasp of the popular tools and methodologies used in project management that are needed in Project Management.
 
-**Hands-on Projects Included:**
+## Hands-on Projects Included:
 
 1. Developed a project charter, RACI, stakeholder matrix and analysis, and project budget.
 
