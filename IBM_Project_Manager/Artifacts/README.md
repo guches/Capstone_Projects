@@ -19,7 +19,8 @@ The Stacey diagram analysis shows the project goals and recommends planning and 
 
 **Module 3** of the Project Management Professional Certificate (PC) Capstone course. This course allowed me to apply the project management knowledge and skills learned in the previous eight Project Management Professional Certificate (PC) courses.
 
-Module 3: This module introduced the adaptive or Scrum portion of our course. Part of the project scenario is to develop an app that provides real-time marketing data to AHI Inc. using Scrum methodology, overview of module 3:
+This module introduced the adaptive or Scrum portion of our course. Part of the project scenario is to develop an app that provides real-time marketing data to AHI Inc. using Scrum methodology, overview of module 3:
+
 •	I began by developing User Stories, a Product Backlog, and a Sprint Backlog to support the AHI app development using templates and examples provided to guide me.
 •	You can view short Instructional video that provides an overview and example of a User Story, Product Backlog, and Sprint Backlog. This video shows the specifics of the documents and provides instructions on how to complete them.
 •	I was introduced to the concept of a Kanban board and explains burndown charts. I was presented with a Kanban board and burndown chart I analyzed the problems presented in these documents. You will assess what changes the team should make now and what changes the team should have made earlier.
