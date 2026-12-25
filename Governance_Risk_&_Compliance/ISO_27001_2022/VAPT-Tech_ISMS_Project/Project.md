@@ -17,7 +17,6 @@ This drill is specifically designed for beginners and those new to ISMS implemen
 
 ## 1.2 Learning Objectives
 By successfully completing this drill, you will be able to:
-Core ISO 27001 Competencies:
 - Understand and apply the Plan-Do-Check-Act (PDCA) cycle in ISMS implementation
 - Define the scope and boundaries of an ISMS for a real organization
 - Conduct a comprehensive information security risk assessment
